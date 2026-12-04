@@ -1,5 +1,5 @@
 print("Conversor de Temperatura")
-select = input("Escolha a conversão: \n1 - Celsius para Fahrenheit\n2 - Fahrenheit para Celsius\n3 - Celsius para Kelvin\n4 - Kelvin para Celsius\n5 - Fahrenheit para Kelvin\n6 - Kelvin para Fahrenheit\n7 - Celsius para Rømer\n8 - Rømer para Celsius\n9 - Celsius para Newton\n10 - Newton para Celsius\n")
+select = input("Escolha a conversão: \n1 - Celsius para Fahrenheit\n2 - Fahrenheit para Celsius\n3 - Celsius para Kelvin\n4 - Kelvin para Celsius\n5 - Fahrenheit para Kelvin\n6 - Kelvin para Fahrenheit\n7 - Celsius para Rømer\n8 - Rømer para Celsius\n9 - Celsius para Newton\n10 - Newton para Celsius\n11 - Celsius para Delisle\n12 - Delisle para Celsius\n")
 if select == "1":
     C = float(input("Digite o valor em Celsius: "))
 
@@ -60,3 +60,15 @@ elif select == "10":
     C = N * (100 / 33)
 
     print(N,"Newton é igual a",C,"Celsius")
+elif select == "11":
+    C = float(input("Digite o valor em Celsius: "))
+
+    D = (100 - C) * 1.5
+
+    print(C,"Celsius é igual a",D,"Delisle")
+elif select == "12":
+    D = float(input("Digite o valor em Delisle: "))
+
+    C = 100 - (D * 2/3)
+
+    print(D,"Delisle é igual a",C,"Celsius")
