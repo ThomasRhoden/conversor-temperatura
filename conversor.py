@@ -1,5 +1,5 @@
 print("Conversor de Temperatura")
-select = input("Escolha a conversão: \n1 - Celsius para Fahrenheit\n2 - Fahrenheit para Celsius\n3 - Celsius para Kelvin\n4 - Kelvin para Celsius\n")
+select = input("Escolha a conversão: \n1 - Celsius para Fahrenheit\n2 - Fahrenheit para Celsius\n3 - Celsius para Kelvin\n4 - Kelvin para Celsius\n5 - Fahrenheit para Kelvin\n6 - Kelvin para Fahrenheit\n")
 if select == "1":
     C = float(input("Digite o valor em Celsius: "))
 
@@ -24,3 +24,15 @@ elif select == "4":
     C = K - 273.15
 
     print(K,"Kelvin é igual a",C,"Celsius")
+elif select == "5":
+    F = float(input("Digite o valor em Fahrenheit: "))
+
+    K = ((F - 32) * 5 / 9) + 273.15
+
+    print(F,"Fahrenheit é igual a",K,"Kelvin")
+elif select == "6":
+    K = float(input("Digite o valor em Kelvin: "))
+
+    F = ((K - 273.15) * 9 / 5) + 32
+
+    print(K,"Kelvin é igual a",F,"Fahrenheit")
